@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="174" viewBox="0 0 680 174" role="img" aria-labelledby="t d">
+<title id="t">From a failure event to three different metrics</title><desc id="d">Mission reliability asks whether a failure occurred. Availability checks what state was observed. Resilience compares the impact and recovery over time.</desc>
+<rect width="680" height="174" rx="12" fill="#eff7fa"/>
+<g stroke="#205b73" stroke-width="2" fill="#fff">
+<rect x="235" y="18" width="210" height="43" rx="8"/>
+<path d="M340 61v24H113v20m227-20v20m0-20h227v20" fill="none"/>
+<rect x="20" y="105" width="186" height="43" rx="8"/><rect x="247" y="105" width="186" height="43" rx="8"/><rect x="474" y="105" width="186" height="43" rx="8"/>
+</g><g fill="#163b4c" font-family="system-ui,sans-serif" text-anchor="middle" font-size="17">
+<text x="340" y="45">Failure event</text><text x="113" y="132">Mission reliability</text><text x="340" y="132">Availability</text><text x="567" y="132">Resilience</text>
+</g></svg>

@@ -1,0 +1,142 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Start"
+  },
+  {
+    "file": "docs/00.md",
+    "title": "Prelude · Defining a reliability question",
+    "part": "Start"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1 · From lifetimes to failure rates",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2 · Combining component reliability",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3 · Timing, repairs, and shared failures",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4 · Estimating parameters from evidence",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "05 · Choosing and fitting lifetime models",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "06 · Learning faster from stress tests",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "07 · Understanding how things fail",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "08 · Keeping service usable through disruption",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9 · Counting recurrent failures",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10 · Decide when to maintain and inspect",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11 · Model warranties and claims",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/12.md",
+    "title": "12 · Apply reliability models to case studies",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/app-a.md",
+    "title": "Appendix A · Evaluating the gamma function",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/app-b.md",
+    "title": "Appendix B · Reliability of runs of consecutive failures",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/app-c.md",
+    "title": "Appendix C · Ordering parts in a run-sensitive system",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/app-d.md",
+    "title": "Appendix D · Solving time-dependent state equations",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/app-e.md",
+    "title": "Appendix E · Local root updates",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/app-f.md",
+    "title": "Appendix F · Selecting indexed coefficients",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/app-g.md",
+    "title": "Appendix G · Reading a tabulated variance",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/app-h.md",
+    "title": "Appendix H · Testing a root-solver implementation",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/app-i.md",
+    "title": "Appendix I · Normal-sample coefficients under censoring",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/app-j.md",
+    "title": "Appendix J · Establishing the scope of Baker’s algorithm",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/app-k.md",
+    "title": "Appendix K · Reading a standard normal probability",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/app-l.md",
+    "title": "Appendix L · Choosing a chi-square cutoff",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/app-m.md",
+    "title": "Appendix M · Independent review checks",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/references.md",
+    "title": "Edition and references",
+    "part": "References"
+  }
+]
